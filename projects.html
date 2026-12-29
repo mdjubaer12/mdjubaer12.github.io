@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ongoing Research Projects | Md Jubaer Rahman</title>
+<meta name="description" content="Ongoing Research Projects of Md Jubaer Rahman, medical image analysis researcher.">
+<link rel="stylesheet" href="style.css">
+<script src="jaw.js" defer></script><script src="arch.js" defer></script><script src="site.js" defer></script>
+<script src="counter.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="name" href="index.html">Md Jubaer Rahman</a>
+<nav aria-label="Pages"><a href="index.html">About</a><a href="news.html">News</a><a href="publications.html">Publications</a><a href="projects.html" aria-current="page">Ongoing Research Projects</a><a href="teaching.html">Teaching and Service</a><a href="awards.html">Awards and Fellowship</a><a href="contact.html">Contact</a></nav></div></header>
+<main><div class="wrap">
+<h1>Ongoing Research Projects</h1>
+<article class="proj"><h2>3D CBCT</h2>
+<p class="meta">With Prof. Ulas Bagci</p>
+<p>We are developing a method that analyzes every tooth in a <mark>cone-beam CT</mark> scan in three steps.</p>
+<figure class="arch"><div class="steps" role="group" aria-label="Steps">
+<button aria-pressed="true"><b>Tooth segmentation</b>Each tooth gets its own label.</button>
+<button aria-pressed="false"><b>Missing tooth detection</b>A gap is matched to the tooth that should be there.</button>
+<button aria-pressed="false"><b>Morphological measurement</b>Volume, length, angulation, and distance to the canal and sinus.</button>
+<div class="read" aria-live="polite"></div></div>
+<div><div class="stage"><canvas role="img" aria-label="Drawn 3D model of the jaws and teeth"></canvas><label><input type="checkbox" class="see"> See-through jaws</label></div>
+<p class="hint"></p><div class="chart" role="group" aria-label="Tooth numbers"></div></div>
+<figcaption>Interactive demo. Drag to rotate.</figcaption></figure>
+<figure><div class="panels"><span>Ground truth</span>
+<span>Prediction</span>
+<span>Ground truth, transparent jaws</span>
+<span>Prediction, transparent jaws</span>
+<div><i>Ground truth</i><img src="images/cbct-front-truth.jpg" alt="Ground truth, front view" width="760" height="647"></div>
+<div><i>Prediction</i><img src="images/cbct-front-prediction.jpg" alt="Prediction, front view" width="760" height="647"></div>
+<div><i>Ground truth, transparent jaws</i><img src="images/cbct-front-truth-clear.jpg" alt="Ground truth, transparent jaws, front view" width="760" height="647"></div>
+<div><i>Prediction, transparent jaws</i><img src="images/cbct-front-prediction-clear.jpg" alt="Prediction, transparent jaws, front view" width="760" height="647"></div>
+<div><i>Ground truth</i><img src="images/cbct-right-truth.jpg" alt="Ground truth, patient's right view" width="760" height="496"></div>
+<div><i>Prediction</i><img src="images/cbct-right-prediction.jpg" alt="Prediction, patient's right view" width="760" height="496"></div>
+<div><i>Ground truth, transparent jaws</i><img src="images/cbct-right-truth-clear.jpg" alt="Ground truth, transparent jaws, patient's right view" width="760" height="496"></div>
+<div><i>Prediction, transparent jaws</i><img src="images/cbct-right-prediction-clear.jpg" alt="Prediction, transparent jaws, patient's right view" width="760" height="496"></div>
+<div><i>Ground truth</i><img src="images/cbct-left-truth.jpg" alt="Ground truth, patient's left view" width="760" height="496"></div>
+<div><i>Prediction</i><img src="images/cbct-left-prediction.jpg" alt="Prediction, patient's left view" width="760" height="496"></div>
+<div><i>Ground truth, transparent jaws</i><img src="images/cbct-left-truth-clear.jpg" alt="Ground truth, transparent jaws, patient's left view" width="760" height="496"></div>
+<div><i>Prediction, transparent jaws</i><img src="images/cbct-left-prediction-clear.jpg" alt="Prediction, transparent jaws, patient's left view" width="760" height="496"></div>
+</div><figcaption>One selected example, seen from the front, the patient's right and the patient's left. Mandibular canals are red and maxillary sinuses blue.</figcaption></figure></article>
+<div class="pair"><article class="proj"><h2>Retinopathy of prematurity</h2>
+<p class="meta">With Prof. Ulas Bagci and ophthalmologist Dr. Havvanur Bayraktar</p>
+<p>We are segmenting <mark>retinal arteries and veins</mark> in infants treated with anti-VEGF injections, to study biomarkers of <mark>persistent avascular retina</mark>.</p>
+<figure><div class="compare"><img src="images/rop-illustration.jpg" width="1200" height="1200" alt="Drawn infant retina with vessels that stop before the edge"><img src="images/rop-artery-vein-illustration.jpg" width="1200" height="1200" alt="The same drawing with arteries in red and veins in blue"><input type="range" min="0" max="100" value="50" aria-label="Move between the retina and its vessel map"></div><figcaption>Illustration. Drag the line to see arteries in red and veins in blue.</figcaption></figure></article>
+<article class="proj"><h2>Diabetic retinopathy</h2>
+<p class="meta">Master's thesis</p>
+<p>I am building a <mark>Bangladesh-representative fundus image dataset</mark> for <mark>semi-supervised</mark> detection and grading.</p>
+<figure><div class="one"><img class="zoom" src="images/diabetic-retinopathy-illustration.jpg" width="1200" height="1200" alt="Drawn retina with hemorrhages, yellow exudates and pale cotton wool spots"></div><figcaption>Illustration.</figcaption></figure></article></div>
+</div></main>
+<footer><div class="wrap">© 2026</div></footer>
+</body>
+</html>
